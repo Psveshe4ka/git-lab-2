@@ -1,2 +1,2 @@
-Назва: Git Lab Project
+Назва: Git Lab Project (Рєпін)
 Група: З-41
